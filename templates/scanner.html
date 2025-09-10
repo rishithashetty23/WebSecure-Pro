@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Start New Scan - WebSecure Pro</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; }
+        form { max-width: 500px; }
+        input, select { width: 100%; padding: 8px; margin: 5px 0; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; }
+    </style>
+</head>
+<body>
+    <h1>Start New Vulnerability Scan</h1>
+    <form id="scanForm">
+        <label>Target URL:</label>
+        <input type="url" id="targetUrl" required>
+        
+        <label>Scan Type:</label>
+        <select id="scanType">
+            <option value="quick">Quick Scan</option>
+            <option value="comprehensive">Comprehensive Scan</option>
+        </select>
+        
+        <label>Scan Name:</label>
+        <input type="text" id="scanName" placeholder="Optional scan name">
+        
+        <button type="submit">Start Scan</button>
+    </form>
+    
+    <script>
+        document.getElementById('scanForm').onsubmit = function(e) {
+            e.preventDefault();
+            // Add scan start logic here
+            alert('Scan functionality requires frontend JavaScript implementation');
+        };
+    </script>
+</body>
+</html>
+

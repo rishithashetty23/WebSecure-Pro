@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WebSecure Pro Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2em; }
+        h1 { color: #333; }
+    </style>
+</head>
+<body>
+    <h1>WebSecure Pro Dashboard</h1>
+    <p>Welcome to your vulnerability scanner dashboard.</p>
+    <div>
+        <h2>Quick Stats</h2>
+        <p>Total Scans: {{ stats.total_scans or 0 }}</p>
+        <p>Completed Scans: {{ stats.completed_scans or 0 }}</p>
+        <p>Total Vulnerabilities: {{ stats.total_vulnerabilities or 0 }}</p>
+    </div>
+</body>
+</html>
+
